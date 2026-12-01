@@ -4,8 +4,8 @@ App de Sensa para las dos cuentas del proyecto: el **usuario del negocio**
 (sus sensores, acciones en el nodo y reporte del día) y el **administrador
 de plataforma** (panel, negocios y promoción de usuarios).
 
-Habla con el backend de `../backend` usando el contrato de
-`claude/Sensa_backend_contrato.md`. La app no decide permisos: el rol lo
+Habla con el backend de `../backend` usando el contrato descrito en
+`../backend/README.md` (secciones 4 y 5). La app no decide permisos: el rol lo
 devuelve el backend y cada endpoint lo vuelve a revisar.
 
 ## Correr la app
