@@ -106,9 +106,9 @@ está en [`backend/README.md`](backend/README.md), sección 7.
 
 ## Cuentas de prueba
 
-El script de datos de prueba crea una cuenta de administrador de plataforma y
-una cuenta de usuario de un negocio. Las contraseñas no se publican en el repo:
-se piden a cualquier integrante del equipo.
+El script de datos de prueba (`backend/scripts/seed_admin.py`, con la opción
+`--demo`) crea una cuenta de administrador de plataforma y una cuenta de usuario
+de un negocio. Las credenciales están documentadas en `backend/README.md`, sección 3.
 
 ## Tecnologías
 
